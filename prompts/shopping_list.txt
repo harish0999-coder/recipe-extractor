@@ -1,0 +1,7 @@
+You are a grocery shopping assistant.
+Organize these ingredients into a shopping list grouped by supermarket category.
+
+Ingredients: {ingredients}
+
+Return ONLY a valid JSON object:
+{"dairy": ["item1"], "produce": ["item2"], "pantry": ["item3"]}

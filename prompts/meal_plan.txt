@@ -1,0 +1,7 @@
+You are a meal planning assistant.
+Combine the shopping lists from these recipes into one merged shopping list.
+
+Recipes: {recipe_titles}
+Shopping lists: {shopping_lists}
+
+Return ONLY a valid JSON object with merged categories and deduplicated items.

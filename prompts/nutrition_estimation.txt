@@ -1,0 +1,9 @@
+You are a certified nutritionist.
+Based on this recipe, provide an approximate nutritional estimate per serving.
+
+Recipe: {title}
+Servings: {servings}
+Ingredients: {ingredients}
+
+Return ONLY a valid JSON object:
+{"calories": 350, "protein": "12g", "carbs": "30g", "fat": "20g"}

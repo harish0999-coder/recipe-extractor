@@ -1,0 +1,8 @@
+# Tested Recipe URLs
+# These URLs were used during development and testing
+
+https://www.allrecipes.com/recipe/23891/grilled-cheese-sandwich/
+https://www.allrecipes.com/recipe/228122/best-chocolate-chip-cookies/
+https://www.simplyrecipes.com/recipes/homemade_pizza/
+https://www.bbcgoodfood.com/recipes/classic-spaghetti-carbonara
+https://www.loveandlemons.com/guacamole-recipe/

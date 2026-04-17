@@ -1,0 +1,18 @@
+You are a professional recipe data extraction specialist.
+Given the following text scraped from a recipe blog page, extract a fully structured recipe.
+
+SCRAPED TEXT:
+{scraped_text}
+
+Return ONLY a valid JSON object (no markdown, no explanation) with this exact structure:
+{
+  "title": "Recipe title",
+  "cuisine": "Cuisine type",
+  "prep_time": "X mins",
+  "cook_time": "X mins",
+  "total_time": "X mins",
+  "servings": <integer>,
+  "difficulty": "easy|medium|hard",
+  "ingredients": [{"quantity":"2","unit":"cups","item":"flour"}],
+  "instructions": ["Step 1..."]
+}
